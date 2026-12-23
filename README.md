@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: start CheapFlightPrices (Nov 2026); ship a weekly AI research pipeline (Feb 2026); build a serverless AWS data pipeline (Oct 2025); join GitHub (Jul 2023)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build CheapFlightPrices, a fare tracker (Dec 2026); ship a weekly AI research pipeline (Feb 2026); build a serverless AWS data pipeline (Oct 2025); join GitHub (Jul 2023)"></picture>
 </p>
 
 <p align="center">
@@ -27,12 +27,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: Commits 19, PRs 1, Issues 0, Stars 0, Repos 6"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Python 65%, JavaScript 22%, Jupyter Notebook 13%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: Commits 22, PRs 1, Issues 0, Stars 0, Repos 7"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Python 69%, JavaScript 19%, Jupyter Notebook 11%, Shell 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph. Contributions, past year: 15 (Dec 21, 2025 - Dec 23, 2026). Current streak: 1 day (Dec 23, 2026). Longest streak, past year: 1 day (Dec 23, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph. Contributions, past year: 20 (Dec 21, 2025 - Dec 24, 2026). Current streak: 1 day (Dec 24, 2026). Longest streak, past year: 1 day (Dec 24, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 
 <p align="center">
   <a href="https://github.com/MushirulX/Data-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="Data-Analysis: Sales analytics dashboard built from customer, order and shipping data. Power BI."></picture></a>
-  <a href="https://github.com/MushirulX/CheapFlightPrices"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="CheapFlightPrices: A new project about flight prices. Just created, code still to come."></picture></a>
+  <a href="https://github.com/MushirulX/CheapFlightPrices"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="CheapFlightPrices: Watches flight routes, keeps a price history and tells you when a fare is actually cheap. Python."></picture></a>
 </p>
 
 <p align="center">

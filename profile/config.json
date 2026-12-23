@@ -6,7 +6,7 @@
   "location": "",
   "photo": "avatar.png",
   "about": [
-    { "message": "start CheapFlightPrices", "date": "Nov 2026" },
+    { "message": "build CheapFlightPrices, a fare tracker", "date": "Dec 2026" },
     { "message": "ship a weekly AI research pipeline", "date": "Feb 2026" },
     { "message": "build a serverless AWS data pipeline", "date": "Oct 2025" },
     { "message": "join GitHub", "date": "Jul 2023" }
@@ -74,9 +74,9 @@
     {
       "name": "CheapFlightPrices",
       "url": "https://github.com/MushirulX/CheapFlightPrices",
-      "description": "A new project about flight prices. Just created, code still to come.",
-      "language": "",
-      "tags": ["new"]
+      "description": "Watches flight routes, keeps a price history and tells you when a fare is actually cheap.",
+      "language": "Python",
+      "tags": ["sqlite", "cli", "alerts"]
     }
   ],
   "links": [
