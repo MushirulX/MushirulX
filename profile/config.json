@@ -1,0 +1,101 @@
+{
+  "username": "MushirulX",
+  "name": "MUSHIRUL",
+  "fullName": "Mushirul Aman",
+  "role": "Lead Data & AI Engineer",
+  "location": "",
+  "photo": "avatar.png",
+  "about": [
+    { "message": "start CheapFlightPrices", "date": "Nov 2026" },
+    { "message": "ship a weekly AI research pipeline", "date": "Feb 2026" },
+    { "message": "build a serverless AWS data pipeline", "date": "Oct 2025" },
+    { "message": "join GitHub", "date": "Jul 2023" }
+  ],
+  "stack": [
+    "Python", "Spark", "Databricks", "Snowflake", "dbt", "Airflow", "Kafka", "Flink",
+    "AWS", "Azure", "Google Cloud", "Terraform", "Docker", "FastAPI", "MLflow", "Redis"
+  ],
+  "certifications": [
+    {
+      "name": "Databricks Certified Generative AI Engineer Associate",
+      "issuer": "Databricks",
+      "logo": "Databricks",
+      "issued": "Nov 2026",
+      "expires": "Nov 2028",
+      "url": "https://credentials.databricks.com/6fa99e33-6c1b-4e94-96a6-10e625b3b8be"
+    },
+    {
+      "name": "Databricks Certified Data Engineer Professional",
+      "issuer": "Databricks",
+      "logo": "Databricks",
+      "issued": "Dec 2025",
+      "expires": "Dec 2027",
+      "url": "https://credentials.databricks.com/98cc9e8d-a088-445d-8202-b3d974822442"
+    },
+    {
+      "name": "Claude Certified Architect - Professional",
+      "issuer": "Anthropic",
+      "logo": "Claude",
+      "issued": "Nov 2026",
+      "expires": "Nov 2027",
+      "url": "https://www.credly.com/badges/987cadc4-4082-4471-b988-9370e8be4dc9"
+    },
+    {
+      "name": "AWS Certified Solutions Architect - Associate",
+      "issuer": "Amazon Web Services",
+      "logo": "AWS",
+      "issued": "Nov 2026",
+      "expires": "Nov 2029",
+      "url": "https://www.credly.com/badges/15f23ce0-c78d-4b93-b746-84ee4a977448"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ai-research-flow",
+      "url": "https://github.com/MushirulX/ai-research-flow",
+      "description": "Weekly pipeline that tracks AI news and papers, finds the trends and emails a PDF report.",
+      "language": "Python",
+      "tags": ["modal", "automation", "arxiv"]
+    },
+    {
+      "name": "Rearc-data-quest",
+      "url": "https://github.com/MushirulX/Rearc-data-quest",
+      "description": "Serverless AWS pipeline that fetches, stores and reports on population data.",
+      "language": "Python",
+      "tags": ["aws-lambda", "glue", "cloudformation"]
+    },
+    {
+      "name": "Data-Analysis",
+      "url": "https://github.com/MushirulX/Data-Analysis",
+      "description": "Sales analytics dashboard built from customer, order and shipping data.",
+      "language": "Power BI",
+      "tags": ["dashboard", "sales"]
+    },
+    {
+      "name": "CheapFlightPrices",
+      "url": "https://github.com/MushirulX/CheapFlightPrices",
+      "description": "A new project about flight prices. Just created, code still to come.",
+      "language": "",
+      "tags": ["new"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "" },
+    { "label": "GitHub", "url": "https://github.com/MushirulX" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mushirul-aman/" },
+    { "label": "Email", "url": "" }
+  ],
+  "excludeFromLanguages": ["howso-engine-recipes"],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "face": ["#5E0609", "#9A0B10", "#C40F15", "#E1141A", "#F08A80", "#F4A89F", "#F7C6BF"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "face": ["#420A0E", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E", "#FF9490", "#FFC9C2"]
+    }
+  }
+}
